@@ -1,0 +1,40 @@
+{
+  // ── JDK Path (OpenJDK 23 — discovered at setup) ────────────────────────────
+  "java.jdt.ls.java.home": "C:\\Users\\sashi\\.jdks\\openjdk-23.0.2",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-23",
+      "path": "C:\\Users\\sashi\\.jdks\\openjdk-23.0.2",
+      "default": true
+    }
+  ],
+
+  // ── Java Extension Pack Source/Bin Configuration ─────────────────────────
+  "java.project.sourcePaths": ["src"],
+  "java.project.outputPath": "bin",
+  "java.project.referencedLibraries": [],
+
+  // ── Code Quality ──────────────────────────────────────────────────────────
+  "java.format.enabled": true,
+  "java.saveActions.organizeImports": true,
+  "editor.formatOnSave": true,
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+
+  // ── Terminal ──────────────────────────────────────────────────────────────
+  "terminal.integrated.cwd": "${workspaceFolder}",
+
+  // ── File Associations ─────────────────────────────────────────────────────
+  "files.exclude": {
+    "bin/": true,
+    "**/*.class": true
+  },
+  "files.associations": {
+    "*.java": "java"
+  },
+
+  // ── Search Exclusions ─────────────────────────────────────────────────────
+  "search.exclude": {
+    "bin/": true
+  }
+}
