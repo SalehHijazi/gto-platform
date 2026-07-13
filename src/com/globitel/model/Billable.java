@@ -1,9 +1,9 @@
 package com.globitel.model;
 
 /**
- * Demonstrates: Interface
- * Any class that implements this interface MUST provide logic 
- * for calculating its cost.
+ * Defines the billing contract for any chargeable event in the system.
+ * Any class that represents a billable usage record must implement this
+ * interface and provide its own cost calculation logic.
  */
 public interface Billable {
     double calculateCost();
